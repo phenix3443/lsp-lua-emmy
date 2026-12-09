@@ -1,0 +1,17 @@
+{
+  "title": "lsp-lua-emmy",
+  "description": "lsp-mode client for EmmyLua-LS-all.jar",
+  "navigation": {
+    "Overview": "#overview",
+    "Install": "#quick-start",
+    "License": "#license",
+    "Issues": "https://github.com/phenix3443/lsp-lua-emmy/issues"
+  },
+  "badges": [
+    {
+      "label": "License",
+      "url": "https://github.com/phenix3443/lsp-lua-emmy/blob/master/LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/lsp-lua-emmy"
+    }
+  ]
+}
